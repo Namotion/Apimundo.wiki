@@ -10,8 +10,8 @@
 
 **Project**
 
-- Can see all public and private services and environments of the project
-- Can see all activity logs and notes
+- Can see all **public and private** services and environments of the project
+- Can see all **activity logs and notes**
 
 **Package Feed**
 
