@@ -1,1 +1,1 @@
-- [Permissions]
+- [[Authorization]]
