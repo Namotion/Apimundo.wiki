@@ -1,6 +1,12 @@
 # Consumer
 
+**Project**
+
 - Can only view public services and environments
+
+**Package Feed**
+
+- TBD.
 
 # Stakeholder
 
@@ -18,6 +24,10 @@
 **Project**
 
 - Can view and edit all services, environment and other entities
+
+**Package Feed**
+
+- TBD.
 
 # Admin
 
