@@ -2,7 +2,7 @@
 
 **Project**
 
-- Can only view public services and environments
+- Can only view **public services and environments**
 
 **Package Feed**
 
