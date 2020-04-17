@@ -1,22 +1,25 @@
-# Admin
+# Consumer
 
-- TBD
-
-# Manager
-
-- TBD
+- Can only view public services and environments
 
 # Stakeholder
 
 **Project**
 
-- Can see all **public and private services and environments** of the project
-- Can see all **activity logs and notes**
+- Can view all **public and private services and environments**
+- Can view all **activity logs and notes**
 
 **Package Feed**
 
 - TBD.
 
-# Consumer
+# Manager
 
-- Can only see public services and environments of the project
+**Project**
+
+- Can view and edit all services, environment and other entities
+
+# Admin
+
+- Has all permissions from the other roles
+- Can manage security and payment features
