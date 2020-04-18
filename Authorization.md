@@ -10,6 +10,8 @@
 
 # Stakeholder
 
+In a free (non-premium) or open source project everyone is a Stakeholder.
+
 **Project**
 
 - Can view all **public and private services and environments**
