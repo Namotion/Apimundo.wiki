@@ -1,3 +1,5 @@
+Permissions assigned to the user “Everyone” applies to all users also unauthenticated/anonymous ones.
+
 # Consumer
 
 **Project**
@@ -10,7 +12,7 @@
 
 # Stakeholder
 
-In a free (non-premium) or open source project everyone is a Stakeholder.
+In a free (non-premium) or open source project everyone is a Stakeholder and you cannot delete the role assignment to “Everyone” until you pay for a premium project.
 
 **Project**
 
