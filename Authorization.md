@@ -8,7 +8,7 @@ Permissions assigned to the user “Everyone” apply to all users also unauthen
 
 **Package Feed**
 
-- TBD.
+- Can only view public packages (not implemented yet).
 
 # Stakeholder
 
