@@ -8,7 +8,7 @@ Permissions assigned to the user “Everyone” apply to all users also unauthen
 
 **Package Feed**
 
-- Can only view public packages (not implemented yet).
+- Can only view public packages (not implemented yet)
 
 # Stakeholder
 
@@ -21,7 +21,7 @@ In a free (non-premium) or open source project everyone is a Stakeholder and you
 
 **Package Feed**
 
-- TBD.
+- Can view all **package feeds and packages**
 
 # Manager
 
@@ -31,9 +31,10 @@ In a free (non-premium) or open source project everyone is a Stakeholder and you
 
 **Package Feed**
 
-- TBD.
+- No more permissions
 
 # Admin
 
 - Has all permissions from the other roles
 - Can manage security and payment features
+- Can create new package feeds
