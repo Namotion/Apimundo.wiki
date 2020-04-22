@@ -1,5 +1,3 @@
-# Entities
-
 The system allows you to manage the documentation of the following high-level entities:
 
 - Organizations
