@@ -27,11 +27,11 @@ In a free (non-premium) or open source project everyone is a Stakeholder and you
 
 **Project**
 
-- Can view and edit all services, environment and other entities
+- Can view and edit all services, environments and other entities
 
 **Package Feed**
 
-- No more permissions
+- Can change the visibility of a package (private/public)
 
 # Admin
 
