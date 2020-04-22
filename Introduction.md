@@ -10,6 +10,7 @@ The system allows you to manage the documentation of the following high-level en
         - Repositories
             - Code Project (e.g. .csproj)
     - Package feeds (e.g. NuGet)
+        - Package
 
 ## Organization
 
