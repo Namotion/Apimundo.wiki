@@ -1,7 +1,8 @@
 # Entities
 
-- Organization
-    - Project
-        - Service
-        - Environmemt
-    - Package feed (e.g. NuGet)
+- Organizations
+    - Projects
+        - Services
+            - Endpoints (e.g. OpenAPI, GRPC, GraphQL)
+        - Environments
+    - Package feeds (e.g. NuGet)
