@@ -7,7 +7,7 @@ The system allows you to manage the documentation of the following high-level en
         - Environments
         - Repositories
             - Code Project (e.g. .csproj)
-    - Package feeds (e.g. NuGet)
+    - Package Feeds (e.g. NuGet)
         - Package
 
 ## Organization
@@ -30,6 +30,6 @@ An endpoint is an API which can be consumed by other services or external consum
 
 TBD. 
 
-## Package feed
+## Package Feed
 
 TBD. 
