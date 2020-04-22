@@ -5,5 +5,6 @@ Requirements:
 - Docker host (e.g. an Azure App Service)
 - Azure SQL
 - Azure Blob Storage
+- Application Insights (optional)
 
 TBD.
