@@ -1,3 +1,4 @@
 - [[Introduction]]
 - [[Installation]]
 - [[Authorization]]
+- [[Automation]]
