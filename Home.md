@@ -2,3 +2,4 @@
 - [[Installation]]
 - [[Authorization]]
 - [[Automation]]
+- [[Recommenders]]
