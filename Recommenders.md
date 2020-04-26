@@ -1,6 +1,6 @@
 Sample:
 
-```
+```json
 [
   {
     "discriminator": "HttpSchemaNameBestPracticesRecommender"
@@ -37,6 +37,19 @@ Sample:
     "parameterFormat": "date-time",
     "regex": "^(dateTime)|(.*DateTime.*)$",
     "discriminator": "HttpParameterNameRegexRecommender"
+  }
+]
+```
+
+The default recommenders: 
+
+```json
+[
+  {
+    "discriminator": "HttpSchemaNameBestPracticesRecommender"
+  },
+  {
+    "discriminator": "HttpSchemaPropertyBestPracticesRecommender"
   }
 ]
 ```
