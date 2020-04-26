@@ -14,7 +14,7 @@ The system allows you to manage the documentation of the following high-level en
 
 The organization is the entry point to other entities and usually represents a company with its projects and package feeds.
 
-For more information, see [[organizations]].
+Read more about [[organizations]].
 
 ## Project
 
