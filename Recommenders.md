@@ -41,7 +41,7 @@ Sample recommenders:
 ]
 ```
 
-The default recommenders: 
+The default recommenders (if editor is empty): 
 
 ```json
 [
