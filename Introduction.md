@@ -14,17 +14,25 @@ The system allows you to manage the documentation of the following high-level en
 
 The organization is the entry point to other entities and usually represents a company with its projects and package feeds.
 
+For more information, see [[organizations]].
+
 ## Project
 
 TBD.
+
+For more information, see [[projects]].
 
 ## Service
 
 A service represents a logical microservice with a well defined public API surface, called Endpoints. A service can have one deployment per environment. Each deployment can have its own health state and version. A service can reference packages of a package feed - usually these are SDK client libraries to use the service. 
 
+For more information, see [[services]].
+
 ## Endpoint
 
 An endpoint is an API which can be consumed by other services or external consumers. There are various endpoint types like OpenAPI, GRPC or GraphQL.
+
+For more information, see [[endpoints]].
 
 ## Environment
 
