@@ -62,3 +62,9 @@ The default recommenders (if editor is empty):
   }
 ]
 ```
+
+To disable all recommenders use:
+
+```json
+[]
+```
