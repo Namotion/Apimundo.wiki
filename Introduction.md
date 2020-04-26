@@ -2,13 +2,13 @@ The system allows you to manage the documentation of the following high-level en
 
 - Organizations
     - Projects
-        - Services
-            - Endpoints (e.g. OpenAPI, GRPC, GraphQL)
-        - Environments
-        - Repositories
+        - [[Services]]
+            - [[Endpoints]] (e.g. OpenAPI, GRPC, GraphQL)
+        - [[Environments]]
+        - [[Repositories]]
             - Code Project (e.g. .csproj)
-    - Package Feeds (e.g. NuGet)
-        - Package
+    - [[Package Feeds]] (e.g. NuGet)
+        - [[Package]]
 
 ## Organization
 
