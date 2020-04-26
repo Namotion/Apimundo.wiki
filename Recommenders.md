@@ -30,7 +30,7 @@ Sample recommenders:
     "discriminator": "HttpPathRegexRecommender"
   },
   {
-    "name": "HttpOperationParameter.RegexMismatch",
+    "name": "HttpOperation.ParameterName.RegexMismatch",
     "title": "Invalid parameter name for date time",
     "description": "The date time parameter `{parameter}` should start with 'dateTime' or contain 'DateTime'.",
     "parameterType": "String",
