@@ -37,6 +37,15 @@ Sample recommenders:
     "parameterFormat": "date-time",
     "regex": "^(dateTime)|(.*DateTime.*)$",
     "discriminator": "HttpParameterNameRegexRecommender"
+  },
+  {
+    "name": "HttpSchema.PropertyName.RegexMismatch",
+    "title": "Invalid property name for date time",
+    "description": "The date time property `{property}` should start with 'dateTime' or contain 'DateTime'.",
+    "propertyType": "String",
+    "propertyFormat": "date-time",
+    "regex": "^(dateTime)|(.*DateTime.*)$",
+    "discriminator": "HttpSchemaPropertyNameRegexRecommender"
   }
 ]
 ```
