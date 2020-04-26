@@ -1,4 +1,4 @@
-To manage the OpenAPI Endpoint recommenders go to the Project / Settings / Recommenders and update the JSON with your own rules.
+To manage the OpenAPI Endpoint recommenders go to the **Project / Settings / Recommenders** page and update the JSON with your own rules.
 
 Sample recommenders:
 
