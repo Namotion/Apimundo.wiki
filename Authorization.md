@@ -38,3 +38,4 @@ In a free (non-premium) or open source project everyone is a Stakeholder and you
 - Has all permissions from the other roles
 - Can manage security and payment features
 - Can create new package feeds
+- Can edit project [[recommenders]]
