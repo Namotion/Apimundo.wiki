@@ -1,3 +1,5 @@
+To edit the OpenAPI Endpoint recommenders go to the Project / Settings / Recommenders and update the JSON with your own rules.
+
 Sample recommenders:
 
 ```json
