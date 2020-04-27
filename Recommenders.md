@@ -5,10 +5,10 @@ Sample recommenders:
 ```json
 [
   {
-    "discriminator": "HttpSchemaPropertyNameBestPracticesRecommender"
+    "discriminator": "HttpSchemaNameBestPracticesRecommender"
   },
   {
-    "discriminator": "HttpSchemaPropertyBestPracticesRecommender"
+    "discriminator": "HttpSchemaPropertyNameBestPracticesRecommender"
   },
   {
     "name": "HttpPath.RegexMismatch",
@@ -57,10 +57,10 @@ The default recommenders (if editor is empty):
 ```json
 [
   {
-    "discriminator": "HttpSchemaPropertyNameBestPracticesRecommender"
+    "discriminator": "HttpSchemaNameBestPracticesRecommender"
   },
   {
-    "discriminator": "HttpSchemaPropertyBestPracticesRecommender"
+    "discriminator": "HttpSchemaPropertyNameBestPracticesRecommender"
   }
 ]
 ```
