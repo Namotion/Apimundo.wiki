@@ -13,21 +13,21 @@ Sample recommenders:
   {
     "name": "HttpPath.RegexMismatch",
     "title": "Invalid HTTP Path",
-    "description": "Path should start with `/api/v[0-9]`.",
+    "description": "Path {path} should start with `/api/v[0-9]`.",
     "regex": "^/api/v[0-9]+/.*$",
     "discriminator": "HttpPathRegexRecommender"
   },
   {
     "name": "HttpPath.RegexMismatch",
     "title": "Invalid HTTP Path",
-    "description": "Path segments should use lower case characters only.",
+    "description": "Path {path} segments should use lower case characters only.",
     "regex": "^(/api/v[0-9]+/)?([a-z]*|/|{.*})*$",
     "discriminator": "HttpPathRegexRecommender"
   },
   {
     "name": "HttpPath.RegexMismatch",
     "title": "Invalid HTTP Path",
-    "description": "Path parameters should use alpha characters only.",
+    "description": "Path {path} parameters should use alpha characters only.",
     "regex": "^(/api/v[0-9]+/)?(.*|/|{[a-zA-Z]*})*$",
     "discriminator": "HttpPathRegexRecommender"
   },
