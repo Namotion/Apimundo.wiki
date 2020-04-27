@@ -5,7 +5,7 @@ Sample recommenders:
 ```json
 [
   {
-    "discriminator": "HttpSchemaNameBestPracticesRecommender"
+    "discriminator": "HttpSchemaPropertyNameBestPracticesRecommender"
   },
   {
     "discriminator": "HttpSchemaPropertyBestPracticesRecommender"
@@ -57,7 +57,7 @@ The default recommenders (if editor is empty):
 ```json
 [
   {
-    "discriminator": "HttpSchemaNameBestPracticesRecommender"
+    "discriminator": "HttpSchemaPropertyNameBestPracticesRecommender"
   },
   {
     "discriminator": "HttpSchemaPropertyBestPracticesRecommender"
