@@ -23,6 +23,10 @@ In a free (non-premium) or open source project everyone is a Stakeholder and you
 
 - Can view all **package feeds and packages**
 
+**Other**
+
+- Can close comments
+
 # Manager
 
 **Project**
