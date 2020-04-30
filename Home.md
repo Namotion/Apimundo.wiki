@@ -3,5 +3,5 @@
 - [[Introduction]]
 - [[Installation]]
 - [[Authorization]]
-- [[Automation]]
+- [[Integration]]
 - [[Recommenders]]
