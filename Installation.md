@@ -17,6 +17,6 @@ TBD.
     - Enable access from Azure resources
 - Create an App Service for Containers (Linux)
     - In Containers select “apiverse” (TBD)
-    - In Configuration select Advanced and insert the following JSON with keys of the previously created resources:
+    - In Configuration select Advanced and insert the following JSON with the connection strings and keys of the previously created resources:
 
 TBD.
