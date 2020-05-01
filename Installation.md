@@ -11,7 +11,7 @@ TBD.
 
 ## Installation on Azure
 
-- Create a Azure Blob Storage resource
+- Create an Azure Blob Storage resource
 - Create an Application Insights instance (optional)
 - Create an Azure SQL database
     - Enable access from Azure resources
