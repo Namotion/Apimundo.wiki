@@ -16,7 +16,35 @@ TBD.
 - Create an Azure SQL database
     - Enable access from Azure resources
 - Create an App Service for Containers (Linux)
-    - In Containers select “apiverse” (TBD)
-    - In Configuration select Advanced and insert the following JSON with the connection strings and keys of the previously created resources:
+    - In "Containers settings" select “apiverse” (TBD)
+    - In "Configuration" select "Advanced edit" and insert the following JSON with the connection strings and keys of the previously created resources:
 
-TBD.
+```json
+[
+  {
+    "name": "ApplicationInsights__InstrumentationKey",
+    "value": "XXX",
+    "slotSetting": false
+  },
+  {
+    "name": "Authentication__Audience",
+    "value": "XXX",
+    "slotSetting": false
+  },
+  {
+    "name": "Authentication__Authority",
+    "value": "XXX",
+    "slotSetting": false
+  },
+  {
+    "name": "Storage__BlobConnectionString",
+    "value": "DefaultEndpointsProtocol=https;AccountName=XXX;AccountKey=XXX;EndpointSuffix=core.windows.net",
+    "slotSetting": false
+  },
+  {
+    "name": "Storage__SqlConnectionString",
+    "value": "Server=tcp:XXX.database.windows.net,1433;Initial Catalog=Apiverse;Persist Security Info=False;User ID=apiverse;Password=XXX;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;",
+    "slotSetting": false
+  }
+]
+```
