@@ -1,6 +1,6 @@
 This page describes how to self-host the system as a Docker image.
 
-Requirements:
+## Requirements
 
 - Docker host (e.g. an Azure App Service)
 - Azure SQL
@@ -9,7 +9,7 @@ Requirements:
 
 TBD.
 
-Installation on Azure
+## Installation on Azure
 
 - Create a Azure Blob Storage resource
 - Create an Application Insights instance (optional)
