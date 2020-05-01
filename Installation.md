@@ -8,3 +8,15 @@ Requirements:
 - Application Insights (optional)
 
 TBD.
+
+Installation on Azure
+
+- Create a Azure Blob Storage resource
+- Create an Application Insights instance (optional)
+- Create an Azure SQL database
+    - Enable access from Azure resources
+- Create an App Service for Containers (Linux)
+    - In Containers select “apiverse” (TBD)
+    - In Configuration select Advanced and insert the following JSON with keys of the previously created resources:
+
+TBD.
