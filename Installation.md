@@ -7,7 +7,7 @@ This page describes how to self-host the system as a Docker image.
 - Azure Blob Storage
 - Application Insights (optional)
 
-TBD.
+In the future the system will be able to use different databases and blob storage technologies.
 
 ## Installation on Azure
 
@@ -16,7 +16,7 @@ TBD.
 - Create an Azure SQL database
     - Enable access from Azure resources
 - Create an App Service for Containers (Linux)
-    - In "Containers settings" select “apiverse” (TBD)
+    - In "Containers settings" select "apiverse" (TBD: Where to host the image and how to obtain license?)
     - In "Configuration" select "Advanced edit" and insert the following JSON with the connection strings and keys of the previously created resources:
 
 ```json
