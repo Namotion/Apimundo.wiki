@@ -1,5 +1,18 @@
 To manage the OpenAPI Endpoint recommenders go to the **Project / Settings / Recommenders** page and update the JSON with your own rules.
 
+The default recommenders (if editor is empty): 
+
+```json
+[
+  {
+    "discriminator": "HttpSchemaNameBestPracticesRecommender"
+  },
+  {
+    "discriminator": "HttpSchemaPropertyNameBestPracticesRecommender"
+  }
+]
+```
+
 Sample recommenders:
 
 ```json
@@ -48,19 +61,6 @@ Sample recommenders:
     "propertyFormat": "date-time",
     "regex": "^(dateTime)|(.*DateTime.*)$",
     "discriminator": "HttpSchemaPropertyNameRegexRecommender"
-  }
-]
-```
-
-The default recommenders (if editor is empty): 
-
-```json
-[
-  {
-    "discriminator": "HttpSchemaNameBestPracticesRecommender"
-  },
-  {
-    "discriminator": "HttpSchemaPropertyNameBestPracticesRecommender"
   }
 ]
 ```
