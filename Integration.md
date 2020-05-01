@@ -18,7 +18,7 @@ TBD.
 
 ## Azure DevOps YAML Builds
 
-Upload repository metadata to the system: 
+Upload repository metadata to the system (master branch only): 
 
 ```
 - task: PowerShell@2
