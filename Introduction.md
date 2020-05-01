@@ -1,12 +1,12 @@
 The system allows you to manage the documentation of the following high-level entities:
 
-- Organizations
-    - Projects
+- [[Organizations]]
+    - [[Projects]]
         - [[Services]]
             - [[Endpoints]] (e.g. OpenAPI, GRPC, GraphQL)
         - [[Environments]]
         - [[Repositories]]
-            - Code Project (e.g. .csproj)
+            - [[Code Projects]] (e.g. .csproj)
     - [[Package Feeds]] (e.g. NuGet)
         - [[Package]]
 
