@@ -20,7 +20,7 @@ TBD.
 
 Upload repository metadata to the system (master branch only): 
 
-```
+```yaml
 - task: PowerShell@2
   displayName: 'Upload to Apiverse.io'
   condition: and(succeeded(), eq(variables['Build.SourceBranch'], 'refs/heads/master'))
