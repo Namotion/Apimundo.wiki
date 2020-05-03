@@ -3,5 +3,6 @@
 - [[Introduction]]
 - [[Installation]]
 - [[Authorization]]
+- [[Monitoring]]
 - [[Integration]]
 - [[Recommenders]]
