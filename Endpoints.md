@@ -10,7 +10,7 @@ Types:
 - GRPC
 - GraphQL
 - SigSpec (planned)
-- AsyncAPI
+- AsyncAPI (planned)
 
 ## Environment Endpoints
 
