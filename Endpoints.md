@@ -9,6 +9,8 @@ Types:
 - OpenAPI
 - GRPC
 - GraphQL
+- SigSpec (planned)
+- AsyncAPI
 
 ## Environment Endpoints
 
