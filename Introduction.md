@@ -8,7 +8,7 @@ The system allows you to manage the documentation of the following high-level en
         - [[Repositories]]
             - [[Code Projects]] (e.g. .csproj)
     - [[Package Feeds]] (e.g. NuGet)
-        - [[Package]]
+        - [[Packages]]
 
 ## Organization
 
