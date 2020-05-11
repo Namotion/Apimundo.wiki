@@ -17,7 +17,7 @@ In a free (non-premium) or open source project everyone is a Stakeholder and you
 **Project**
 
 - Can view all **public and private services and environments**
-- Can view all **activity logs and notes (e.g. service deployment notes)**
+- Can view all **activity logs and notes** (e.g. service deployment notes)
 
 **Package Feed**
 
