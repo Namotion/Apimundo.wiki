@@ -1,1 +1,1 @@
-TBD.
+An Organization usually represents a company or enterprise and can contain multiple [[Projects]] or [[Package Feeds]].
