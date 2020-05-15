@@ -6,4 +6,6 @@ An environment is an isolated system where multiple [[Services]] can be deployed
 
 ## Monitoring
 
-Each environment can be linked to a logging backend (e.g. an Application Insights resource). For each [[Service|Services]] you can define a filter so that the logs can be visualized and listed per service and environment.
+Each environment can be linked to a logging backend (e.g. an Application Insights resource). 
+
+Additionally, for each [[Service|Services]] you can define a filter so that the logs can be visualized and listed per service and environment.
