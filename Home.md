@@ -1,5 +1,3 @@
-**Preview docs**
-
 - [[Introduction]]
 - [[Installation]]
 - [[Authorization]]
