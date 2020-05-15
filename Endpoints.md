@@ -1,4 +1,4 @@
-TBD.
+Structure: 
 
 - Endpoints
     - Endpoint Documents (Versions)
