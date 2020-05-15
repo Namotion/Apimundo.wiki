@@ -6,11 +6,11 @@ TBD.
 
 Types: 
 
-- OpenAPI
-- GRPC
-- GraphQL
-- SigSpec (planned)
-- AsyncAPI (planned)
+- [OpenAPI](https://www.openapis.org/)
+- [GRPC](https://grpc.io/)
+- [GraphQL](https://graphql.org/)
+- [SigSpec](https://github.com/RicoSuter/SigSpec) (planned)
+- [AsyncAPI](https://www.asyncapi.com/) (planned)
 
 ## Environment Endpoints
 
