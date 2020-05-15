@@ -1,4 +1,4 @@
-A environment is an isolated system where multiple services can be deployed and operated. For example you could have the following environments:
+An environment is an isolated system where multiple [[Services]] can be deployed and operated. For example you could have the following environments:
 
 - Development (dev)
 - User acceptance testing (uat)
