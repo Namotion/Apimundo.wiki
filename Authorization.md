@@ -2,11 +2,11 @@ Permissions assigned to the user "Everyone" apply to all users and also unauthen
 
 # Consumer
 
-**Project**
+**Projects**
 
 - Can only view **public services and environments**
 
-**Package Feed**
+**Package Feeds**
 
 - Can only view public packages (not implemented yet)
 
@@ -14,12 +14,12 @@ Permissions assigned to the user "Everyone" apply to all users and also unauthen
 
 In a free (non-premium) or open source project everyone is a Stakeholder and you cannot delete the role assignment to “Everyone” until you pay for a premium project.
 
-**Project**
+**Projects**
 
 - Can view all **public and private services and environments**
 - Can view all **activity logs and notes** (e.g. service deployment notes)
 
-**Package Feed**
+**Package Feeds**
 
 - Can view all **package feeds and packages**
 
@@ -30,11 +30,11 @@ In a free (non-premium) or open source project everyone is a Stakeholder and you
 
 # Manager
 
-**Project**
+**Projects**
 
 - Can view and edit all services, environments and other entities
 
-**Package Feed**
+**Package Feeds**
 
 - Can change the visibility of a package (private/public)
 
