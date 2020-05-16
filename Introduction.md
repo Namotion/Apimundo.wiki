@@ -36,7 +36,7 @@ For more information, see [[Endpoints]].
 
 ## Environment
 
-TBD. 
+An environment is an isolated system where multiple [[Services]] can be deployed and operated. 
 
 For more information, see [[Environments]].
 
