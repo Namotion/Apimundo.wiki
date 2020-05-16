@@ -1,4 +1,4 @@
-Apiverse provides some simple monitor integrations.
+Apiverse.io provides various monitoring integrations.
 
 # Application Insights
 
