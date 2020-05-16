@@ -7,7 +7,7 @@ This page describes how to self-host the system as a Docker image.
 - Azure Blob Storage
 - Application Insights (optional)
 
-In the future the system will be able to use different databases and blob storage technologies.
+In the future the system will be able to use different databases and storage technologies.
 
 ## Installation on Azure
 
