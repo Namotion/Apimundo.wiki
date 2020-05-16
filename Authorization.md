@@ -1,4 +1,4 @@
-Permissions assigned to the user "Everyone" apply to all users also unauthenticated/anonymous ones.
+Permissions assigned to the user "Everyone" apply to all users and also unauthenticated/anonymous users.
 
 # Consumer
 
