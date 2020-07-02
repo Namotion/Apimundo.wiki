@@ -5,7 +5,7 @@ Summary:
 - Consumer: Can view public entities
 - Stakeholder: Can view public and private entities
 - Manager: Can edit entities
-- Admin: Can edit security related things
+- Admin: Can edit security related entities
 
 # Consumer
 
