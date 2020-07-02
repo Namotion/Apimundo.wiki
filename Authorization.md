@@ -1,5 +1,12 @@
 Permissions assigned to the user "Everyone" apply to all users and also unauthenticated/anonymous users.
 
+Summary:
+
+- Consumer: Can view public entities
+- Stakeholder: Can view public and private entities
+- Manager: Can edit entities
+- Admin: Can edit security related things
+
 # Consumer
 
 **Projects**
