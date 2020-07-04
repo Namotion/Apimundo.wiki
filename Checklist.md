@@ -4,3 +4,5 @@
 - Add access to logging backend (Application Insights or Seq)
     - Credentials per Environment in the Monitoring tab
     - A log filter per Service
+- Add private NuGet feed in Organization
+- Add repository project (.csproj) scanning to your CI pipelines
