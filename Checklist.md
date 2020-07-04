@@ -1,0 +1,3 @@
+- Add Swagger Ui and Swagger endpoints to your services
+- Add deployment for each service and environment
+    - Requires HTTP health endpoint ideally with ‘version’ property (e.g. ‘1.2.3’)
