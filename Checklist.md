@@ -5,4 +5,4 @@
     - Credentials per Environment in the Monitoring tab
     - A log filter per Service
 - Add private NuGet feed in Organization
-- Add repository project (.csproj) scanning to your CI pipelines
+- Add Repository Project (.csproj) scanning to your CI pipelines
