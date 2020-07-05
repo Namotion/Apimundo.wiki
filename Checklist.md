@@ -6,3 +6,6 @@
     - A log filter per Service
 - Add private NuGet feed in Organization
 - Add Repository Project (.csproj) scanning to your CI pipelines
+
+
+(Ordered by value/effort ratio)
