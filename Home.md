@@ -4,4 +4,5 @@
 - [[Monitoring]]
 - [[Integration]]
 - [[Recommenders]]
+- [[Comments]]
 - [[Checklist]]
