@@ -1,6 +1,6 @@
 Locations: 
 
-- Endpoint: Operations, Schemas, Messages, Services
+- Endpoints: Operations, Schemas, Messages, Services
 - Services
 - Artifacts
 
