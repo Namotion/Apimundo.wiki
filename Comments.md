@@ -1,4 +1,8 @@
-TBD.
+Locations: 
+
+- Endpoint: Operations, Schemas, Messages, Services
+- Services
+- Artifacts
 
 Types: 
 
