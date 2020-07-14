@@ -8,6 +8,7 @@ The system allows you to manage the following high-level entities:
         - [[Repositories]]
             - [[Code Projects]] (e.g. .csproj)
         - [[Recommenders]]
+        - [[Artifacts]]
     - [[Package Feeds]] (e.g. NuGet)
         - [[Packages]]
 
