@@ -13,6 +13,10 @@ Summary:
 
 - Can only view **public services and environments**
 
+**Comments**
+
+- Can view and create Question and Issue comments
+
 **Package Feeds**
 
 - Can only view public packages (not implemented yet)
@@ -28,14 +32,14 @@ In a free (non-premium) or open source project everyone is a Stakeholder and you
 - Can view all **activity logs and notes** (e.g. service deployment notes)
 - Can view all **logs** (Application Insights or Seq)
 
-**Package Feeds**
-
-- Can view all **package feeds and packages**
-
 **Comments**
 
 - Can close comments
 - Can view and create Review [[comments]]
+
+**Package Feeds**
+
+- Can view all **package feeds and packages**
 
 # Manager
 
