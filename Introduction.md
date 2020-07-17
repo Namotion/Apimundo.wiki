@@ -46,6 +46,16 @@ For more information, see [[Environments]].
 
 TBD.
 
+## Recommenders
+
+TBD.
+
+## Artifacts
+
+An artifact represents an external entity which is not tracked within the system. 
+
+For more information, see [[Artifacts]].
+
 ## Package Feeds
 
 TBD. 
