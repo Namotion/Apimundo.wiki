@@ -15,7 +15,7 @@ Summary:
 
 **Comments**
 
-- Can view and create comments of type "Question" and "Issue"
+- Can view and create [[comments]] of type "Question" and "Issue"
 
 **Package Feeds**
 
