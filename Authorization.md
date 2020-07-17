@@ -15,7 +15,7 @@ Summary:
 
 **Comments**
 
-- Can view and create Question and Issue comments
+- Can view and create comments of type "Question" and "Issue"
 
 **Package Feeds**
 
@@ -35,7 +35,7 @@ In a free (non-premium) or open source project everyone is a Stakeholder and you
 **Comments**
 
 - Can close comments
-- Can view and create Review [[comments]]
+- Can view and create [[comments]] of type "Review", "Question" or "Issue"
 
 **Package Feeds**
 
