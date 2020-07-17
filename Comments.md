@@ -1,4 +1,4 @@
-Locations: 
+Places to add comments: 
 
 - Endpoints: 
     - OpenAPI Operations and Schemas
