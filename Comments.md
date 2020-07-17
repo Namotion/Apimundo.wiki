@@ -6,6 +6,8 @@ Locations:
     - gRPC Services and Messages
 - Services
 - Artifacts
+- Packages: 
+    - Types
 
 Types: 
 
