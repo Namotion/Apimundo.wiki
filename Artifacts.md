@@ -1,0 +1,1 @@
+An artifact represents an external entity which is not tracked within the system. 
