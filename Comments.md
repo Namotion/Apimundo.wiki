@@ -1,6 +1,9 @@
 Locations: 
 
-- Endpoints: Operations, Schemas, Messages, Services
+- Endpoints: 
+    - OpenAPI Operations and Schemas
+    - GraphQL Operations
+    - gRPC Services and Messages
 - Services
 - Artifacts
 
