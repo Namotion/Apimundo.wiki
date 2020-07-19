@@ -1,1 +1,1 @@
-An artifact represents an external entity which is not tracked within the system. 
+An artifact represents an external entity which is not tracked within the system. Artifacts are mostly used as documentation nodes in the project overview diagram.
