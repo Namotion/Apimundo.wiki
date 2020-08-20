@@ -28,7 +28,7 @@ Upload repository metadata to the system (master branch only):
     targetType: 'inline'
     script: |
       dotnet tool install -g apimundo.cli
-      add-repository-changeset /organization:"namotion" /project:"apiverse" `
+      apimundo add-repository-changeset /organization:"namotion" /project:"apiverse" `
           /repository:"$(Build.Repository.Name)" /branch:"$(Build.SourceBranchName)" `
           /commit:"$(Build.SourceVersion)" /api-key:"$(ApimundoApiKey)"
 ```
