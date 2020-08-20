@@ -42,7 +42,7 @@ Upload repository metadata to the system (master branch only):
 
 ```yaml
 - task: PowerShell@2
-  displayName: 'Upload to Apiverse.io'
+  displayName: 'Upload to Apimundo'
   condition: and(succeeded(), eq(variables['Build.SourceBranch'], 'refs/heads/master'))
   inputs:
     targetType: 'inline'
