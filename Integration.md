@@ -6,6 +6,12 @@ TBD.
 
 CLI tool to automate Apiverse within your CI/CD pipelines.
 
+To install the global tool run: 
+
+```
+dotnet tool install -g apimundo.cli
+```
+
 ### add-repository-changeset
 
 ```
