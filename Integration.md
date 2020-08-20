@@ -2,19 +2,25 @@ TBD.
 
 # Command line
 
-## Apiverse.CLI
+## Apimundo.CLI
 
 CLI tool to automate Apiverse within your CI/CD pipelines.
 
+### add-repository-changeset
+
+```
+apimundo add-repository-changeset /organization:"namotion" /project:"apiverse" `
+    /repository:"$(Build.Repository.Name)" /branch:"$(Build.SourceBranchName)" `
+    /commit:"$(Build.SourceVersion)" /api-key:"$(ApimundoApiKey)"
+```
+
 # REST API
 
-## Apiverse.Client
+## Apimundo.Client
 
 Client library to use the Apiverse API in .NET
 
 # CI/CD Integration
-
-TBD.
 
 ## Azure DevOps YAML Builds
 
