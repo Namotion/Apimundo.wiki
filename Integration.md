@@ -28,7 +28,7 @@ Upload repository metadata to the system (master branch only):
     targetType: 'inline'
     script: |
       dotnet tool install -g apiverse.cli
-      apiverse add-repository-changeset "namotion" "apiverse" "$(Build.Repository.Name)" "$(Build.SourceBranchName)" "$(Build.SourceVersion)" "$(Build.SourcesDirectory)" --url "https://apiverse.io" --api-key "$(ApiverseApiKey)"
+      add-repository-changeset /organization:"namotion" /project:"apiverse" /repository:"$(Build.Repository.Name)" /branch:"$(Build.SourceBranchName)" /commit:"$(Build.SourceVersion)" /api-key:"$(ApimundoApiKey)"
 ```
 
 The variable `ApiverseApiKey` must be defined as a build variable (can be created in the project admin settings).
