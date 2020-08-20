@@ -1,4 +1,10 @@
-TBD.
+There are many ways to programmatically manage the Apimundo entities.
+
+# REST API
+
+## Apimundo.Client
+
+Client library to use the Apiverse API in .NET
 
 # Command line
 
@@ -27,12 +33,6 @@ apimundo create-service /organization:"kkk" /project:"a" `
     /title:"Bar" `
     /api-key:"myApiKey" /url:"https://apimundo.com"
 ```
-
-# REST API
-
-## Apimundo.Client
-
-Client library to use the Apiverse API in .NET
 
 # CI/CD Integration
 
