@@ -20,6 +20,14 @@ apimundo add-repository-changeset /organization:"myOrganizationName" /project:"m
     /commit:"myCommitHash" /api-key:"myApiKey"
 ```
 
+### create-service
+
+```
+apimundo create-service /organization:"kkk" /project:"a" `
+    /title:"Bar" `
+    /api-key:"myApiKey" /url:"https://apimundo.com"
+```
+
 # REST API
 
 ## Apimundo.Client
