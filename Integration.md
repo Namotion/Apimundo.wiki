@@ -4,13 +4,13 @@ There are many ways to programmatically manage the Apimundo entities.
 
 ## Apimundo.Client
 
-Client library to use the Apimundo Web API in .NET
+Client library to use the [Apimundo Web API](https://apimundo.com/organizations/namotion/projects/apimundo/services/1/endpoints/1/environments/3/version/latest/compare/none) in .NET
 
 # Command line
 
 ## Apimundo.CLI
 
-CLI tool to automate Apiverse within your CI/CD pipelines.
+CLI tool to automate Apimundo within your CI/CD pipelines.
 
 To install the global tool run: 
 
@@ -53,4 +53,4 @@ Upload repository metadata to the system (master branch only):
           /commit:"$(Build.SourceVersion)" /api-key:"$(ApimundoApiKey)"
 ```
 
-The variable `ApiverseApiKey` must be defined as a build variable (can be created in the project admin settings).
+The variable `ApimundoApiKey` must be defined as a build variable (can be created in the project admin settings).
