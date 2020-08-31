@@ -4,11 +4,15 @@ There are many ways to programmatically manage the Apimundo entities.
 
 ## Apimundo.Client
 
+[![Apimundo](https://img.shields.io/badge/Apimundo.Client%20API-Apimundo-728199.svg)](https://apimundo.com/organizations/nuget-org/nuget-feeds/public/packages/Apimundo.Client/versions/latest?tab=types)
+
 Client library to use the [Apimundo Web API](https://apimundo.com/organizations/namotion/projects/apimundo/services/1/endpoints/1/environments/3/version/latest/compare/none) in .NET
 
 # Command line
 
 ## Apimundo.CLI
+
+[![Apimundo](https://img.shields.io/badge/Apimundo.CLI%20API-Apimundo-728199.svg)](https://apimundo.com/organizations/nuget-org/nuget-feeds/public/packages/Apimundo.CLI/versions/latest?tab=types)
 
 CLI tool to automate Apimundo within your CI/CD pipelines.
 
