@@ -4,7 +4,7 @@ There are many ways to programmatically manage the Apimundo entities.
 
 ## Apimundo.Client
 
-Client library to use the Apiverse API in .NET
+Client library to use the Apimundo Web API in .NET
 
 # Command line
 
