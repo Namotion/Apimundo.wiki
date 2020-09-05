@@ -23,7 +23,7 @@ Summary:
 
 # Stakeholder
 
-In a free (non-premium) or open source project everyone is a Stakeholder and you cannot delete the role assignment to “Everyone” until you pay for a premium project.
+In a free (non-premium) or open source project everyone is a Stakeholder and you cannot delete the role assignment to “Everyone” until you pay for a project subscription.
 
 **Projects**
 
