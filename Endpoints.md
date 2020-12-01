@@ -19,3 +19,7 @@ Usually there is only one Endpoint per type.
 ## Environment Endpoints
 
 An Endpoint can have metadata per [[Environment|Environments]] where you can define the URL to the current Endpoint specification and the actual API URL in the given Environment or to the live [Swagger UI](https://github.com/swagger-api/swagger-ui).
+
+## Statistics
+
+To enable OpenAPI Endpoint statistics you need to configure Application Insights credentials in the environment (Seq is currently not supported). In the Service of the Endpoint you need to specify a filter for the particular Service (or "true" to include all logs). With this information Apimundo will retrieve the requests logs and group them by the OpenAPI operations.
