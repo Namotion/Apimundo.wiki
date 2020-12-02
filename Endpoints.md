@@ -22,4 +22,8 @@ An Endpoint can have metadata per [[Environment|Environments]] where you can def
 
 ## Statistics
 
-To enable OpenAPI Endpoint statistics you need to configure Application Insights credentials in the [[Environment|Environments]] under "Monitoring" (Seq is currently not supported). In the [[Service|Services]] of the Endpoint you need to specify a filter for the particular Service (or "true" to include all logs). With this information Apimundo will retrieve the requests logs and group them by the OpenAPI operations.
+To enable OpenAPI Endpoint statistics you need to configure Application Insights credentials in the [[Environment|Environments]] under "Monitoring" (Seq is currently not supported). 
+
+In the [[Service|Services]] of the Endpoint you need to specify a filter for the particular Service (or "true" to include all logs). 
+
+With this information Apimundo will retrieve the requests logs and group them by the OpenAPI operations.
