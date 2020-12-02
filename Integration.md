@@ -24,6 +24,8 @@ dotnet tool install -g apimundo.cli
 
 ### add-repository-changeset
 
+Upload an index of the repository in the current working directory:
+
 ```
 apimundo add-repository-changeset /organization:"myOrganizationName" /project:"myProjectName" `
     /repository:"myRepositoryName" /branch:"myBranchName" `
