@@ -27,17 +27,38 @@ dotnet tool install -g apimundo.cli
 Upload an index of the repository in the current working directory:
 
 ```
-apimundo add-repository-changeset /organization:"myOrganizationName" /project:"myProjectName" `
-    /repository:"myRepositoryName" /branch:"myBranchName" `
-    /commit:"myCommitHash" /api-key:"myApiKey"
+apimundo add-repository-changeset `
+    /organization:"myOrganizationName" `
+    /project:"myProjectName" `
+    /repository:"myRepositoryName" `
+    /branch:"myBranchName" `
+    /commit:"myCommitHash" `
+    /api-key:"myApiKey"
 ```
 
 ### create-service
 
 ```
-apimundo create-service /organization:"kkk" /project:"a" `
-    /title:"Bar" `
+apimundo create-service `
+    /organization:"myOrganizationName" `
+    /project:"myProjectName" `
+    /title:"My Service" `
     /api-key:"myApiKey" /url:"https://apimundo.com"
+```
+
+### compare-endpoint-document
+
+In your CI pipeline you can check the new local OpenAPI specification (`./openapi.json`) against the currently deployed one specified with the endpoint ID and environment name. This is useful to do a check whether the API introduces a breaking change and the major version must be increased. The CLI command fails with code 1 (fail) if the provided API violates [semver](https://semver.org/). 
+
+```
+apimundo compare-endpoint-document `
+    /organization:"myOrganizationName" `
+    /project:"myProjectName" `
+    /endpoint:123 `
+    /environment:"dev" `
+    /path:"./openapi.json" `
+    /api-key:"myApiKey" /url:"https://apimundo.com"
+
 ```
 
 # CI/CD Integration
