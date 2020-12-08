@@ -58,7 +58,6 @@ apimundo compare-endpoint-document `
     /environment:"dev" `
     /path:"./openapi.json" `
     /api-key:"myApiKey" /url:"https://apimundo.com"
-
 ```
 
 # CI/CD Integration
