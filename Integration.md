@@ -64,7 +64,7 @@ apimundo compare-endpoint-document `
 
 ## Azure DevOps YAML Builds
 
-Upload repository metadata to the system (master branch only): 
+Upload repository metadata to Apimundo (master branch only): 
 
 ```yaml
 - task: PowerShell@2
