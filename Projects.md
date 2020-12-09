@@ -1,4 +1,4 @@
-An Organization can have multiple Projects. 
+An [[Organization|Organizations]] can have multiple Projects. 
 
 ## Premium
 
