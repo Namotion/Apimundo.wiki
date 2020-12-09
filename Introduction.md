@@ -21,7 +21,7 @@ For more information, see [[Organizations]].
 
 ## Projects
 
-TBD.
+A project manages a collection of Services, Teams, Environments and individual Permissions.
 
 For more information, see [[Projects]].
 
