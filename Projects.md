@@ -1,4 +1,4 @@
-TBD.
+An Organization can have multiple Projects. 
 
 ## Premium
 
