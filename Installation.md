@@ -43,7 +43,7 @@ In the future the system will be able to use different databases and storage tec
   },
   {
     "name": "Storage__SqlConnectionString",
-    "value": "Server=tcp:XXX.database.windows.net,1433;Initial Catalog=Apiverse;Persist Security Info=False;User ID=apiverse;Password=XXX;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;",
+    "value": "Server=tcp:XXX.database.windows.net,1433;Initial Catalog=Apimundo;Persist Security Info=False;User ID=apiverse;Password=XXX;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;",
     "slotSetting": false
   }
 ]
