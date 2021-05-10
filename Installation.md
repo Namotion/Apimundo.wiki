@@ -54,8 +54,8 @@ In the future the system will be able to use different databases and storage tec
 You can enable App Service authentication and Apimundo will automatically pick up the Azure App Service headers for authentication. 
 To do so just enable Authentication in the App Service and use the following authentication configuration: 
 
-- Authentication__Authority: `https://login.microsoftonline.com/[TenantID]`, the Tenant ID can be found in the Azure Portal, Azure Active Directory Overview page
-- Authentication__Audience: The application ID of the authorized Enterprise Application 
+- **Authentication__Authority:** `https://login.microsoftonline.com/[TenantID]`, the Tenant ID can be found in the Azure Portal, Azure Active Directory Overview page
+- **Authentication__Audience:** The application ID of the authorized Enterprise Application 
 
 ## Notes
 
