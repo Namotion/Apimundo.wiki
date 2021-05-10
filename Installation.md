@@ -48,3 +48,7 @@ In the future the system will be able to use different databases and storage tec
   }
 ]
 ```
+
+## Notes
+
+- Currently Google Analytics is configured to a single instance. If you need to turn this off in your local installation, please contact us.
