@@ -22,6 +22,11 @@ In the future the system will be able to use different databases and storage tec
 ```json
 [
   {
+    "name": "Payment__LicenseKey",
+    "value": "XXX",
+    "slotSetting": false
+  },
+  {
     "name": "ApplicationInsights__InstrumentationKey",
     "value": "XXX",
     "slotSetting": false
