@@ -62,6 +62,8 @@ In the future the system will be able to use different databases and storage tec
 ### Use App Service authentication
 
 You can enable App Service authentication and Apimundo will automatically pick up the Azure App Service headers for authentication. 
+With this option the authentication is completely handled by the Azure App Service and this is the most secure option because not authorized people have no access to the site at all. However you cannot simply use Apimundo API Keys because calls additionally need to go through the App Service authentication and thus in addition you need to login with a user (e.g. password-flow). 
+
 To do so just enable Authentication in the App Service and use the following authentication configuration: 
 
 - **Authentication__Authority:** `https://login.microsoftonline.com/[TenantID]`, the Tenant ID can be found in the Azure Portal, Azure Active Directory Overview page
