@@ -72,3 +72,4 @@ To do so just enable Authentication in the App Service and use the following aut
 ## Notes
 
 - Currently Google Analytics is configured to a single instance. If you need to turn this off in your local installation, please contact us.
+- If the configuration `ApplicationInsights__InstrumentationKey` is not provided then your system will log our Application Insights instance so we can improve the product. If you do not want that your logs leave your premises, then use ` ` (space) as `ApplicationInsights__InstrumentationKey`.
