@@ -1,4 +1,4 @@
-Apiverse.io provides various monitoring integrations.
+Apimundo provides various monitoring integrations.
 
 # Application Insights
 
