@@ -17,11 +17,11 @@ In the future the system will be able to use different databases and storage tec
     - Enable access from Azure resources
 - Create an App Service for Containers (Linux)
     - In "Containers settings" select 
-        - Container Type: Single Container
-        - Registry source: Docker Hub
-        - Repository Access: Public
+        - Container Type: `Single Container`
+        - Registry source: `Docker Hub`
+        - Repository Access: `Public`
         - Full image name and tag: `namotion/apimundo:latest`, or a [specific version](https://hub.docker.com/repository/docker/namotion/apimundo)
-        - Continuous deployment: On to get the latest updates
+        - Continuous deployment: `On`, to get the latest updates
     - In "Configuration" select "Advanced edit" and insert the following JSON with the connection strings and keys of the previously created resources:
         - A license can be purchased [here](https://apimundo.com/organizations/namotion/projects/apimundo?tab=licenses)
 
