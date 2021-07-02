@@ -1,1 +1,1 @@
-TBD.
+A Service Deployment describes a deployment of a [[Service|Services]] version which running in specific [[Environment|Environments]].
