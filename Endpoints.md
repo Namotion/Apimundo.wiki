@@ -14,7 +14,7 @@ There are multiple types of Endpoints:
 - [SigSpec](https://github.com/RicoSuter/SigSpec) (planned)
 - [AsyncAPI](https://www.asyncapi.com/) (planned)
 
-Usually there is only one Endpoint per type.
+Usually there is only one Endpoint per specification type (i.e. a Service usually has only one RESTful web api).
 
 ## Environment Endpoints
 
