@@ -2,9 +2,9 @@ An Endpoint tracks one logical and public API component of a [[Service|Services]
 
 The structure looks as following:
 
-- Endpoints
-    - Endpoint Documents (Versions)
-    - Environment Endpoints
+- **Endpoints**
+    - **Endpoint Documents (Versions):** Each Endpoint can have a specific version served per [[Environment|Environments]]. Older versions are kept so that versions can be compared and the consumer has a history of versions.
+    - **Environment Endpoints**: Describes the current version deployed to a specific [[Service|Services]] version and [[Environment|Environments]]
 
 There are multiple types of Endpoints: 
 
