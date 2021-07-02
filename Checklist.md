@@ -6,7 +6,7 @@ A list of all integrations available:
 - Add logging backend (Application Insights or Seq)
     - Credentials per [[Environment|Environments]] in the Monitoring tab (edit the Environment to add the logging backend credentials)
     - A log filter per [[Service|Services]] (edit the Service to add a logging filter criteria)
-- Add private NuGet feed in your [[Organization|Organizations]]
+- Add a private [[NuGet feed|Package Feeds]] in your [[Organization|Organizations]]
 - Add Repository Project (.csproj) scanning to your CI pipelines
 
 
