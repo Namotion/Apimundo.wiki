@@ -4,6 +4,7 @@ The system allows you to manage the following high-level entities:
     - [[Projects]]
         - [[Services]]
             - [[Endpoints]] (e.g. OpenAPI, GRPC, GraphQL)
+            - [[Service Deployments]]
         - [[Environments]]
         - [[Repositories]]
             - [[Code Projects]] (e.g. .csproj)
