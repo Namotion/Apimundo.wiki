@@ -1,4 +1,7 @@
-Permissions assigned to the user "Everyone" apply to all users and also unauthenticated/anonymous users.
+Rules:
+
+- Permissions assigned to the user "Everyone" apply to all users and also unauthenticated/anonymous users.
+- Permissions assigned on an [[Organization|Organizations]] level also apply for all its [[Projects]].
 
 Summary:
 
