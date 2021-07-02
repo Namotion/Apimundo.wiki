@@ -1,4 +1,4 @@
-This page describes how to self-host the system as a Docker image.
+This page describes how to self-host Apimundo as a Docker image.
 
 ## Requirements
 
