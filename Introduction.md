@@ -7,7 +7,7 @@ The system allows you to manage the following high-level entities:
             - [[Service Deployments]]
         - [[Environments]]
         - [[Repositories]]
-            - [[Code Projects]] (e.g. .csproj)
+            - [[Repository Projects]] (e.g. .csproj)
         - [[Artifacts]]
         - Configuration
             - [[Recommenders]]
