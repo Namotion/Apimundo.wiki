@@ -1,4 +1,4 @@
-An [[Organization|Organizations]] can have multiple Projects. 
+An [[Organization|Organizations]] can have multiple Projects. Each project has multiple [[Services]] which are implemented and maintained by one or multiple [[Teams]]. These Services can be deployed into different [[Environments]].
 
 ## Premium Project
 
