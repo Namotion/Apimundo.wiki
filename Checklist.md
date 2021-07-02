@@ -1,6 +1,6 @@
 A list of all integrations available:
 
-- Add Swagger Ui and Swagger endpoints to your services
+- Add Swagger UI and Swagger endpoints to your services
 - Add deployment for each service and environment
     - Requires an HTTP health endpoint ideally with ‘version’ property (e.g. ‘1.2.3’)
 - Add logging backend (Application Insights or Seq)
