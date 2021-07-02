@@ -11,6 +11,7 @@ The system allows you to manage the following high-level entities:
         - [[Artifacts]]
         - Configuration
             - [[Recommenders]]
+        - [[Teams]]
     - [[Package Feeds]] (e.g. NuGet)
         - [[Packages]]
 
