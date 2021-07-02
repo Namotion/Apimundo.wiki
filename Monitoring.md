@@ -4,7 +4,7 @@ Apimundo provides various monitoring integrations.
 
 **Setup:**
 
-- Edit an Environment to add an Application Insights key to read logs and metrics.
-- Edit a Service to filter this log stream per deployed service.
+- Edit an [[Environment|Environments]] to add an Application Insights key to read logs and metrics.
+- Edit a [[Service|Services]] to filter this log stream per deployed service.
 
 In the Project’s Environments view you can now click on diagram icons to view monitoring info and logs.
