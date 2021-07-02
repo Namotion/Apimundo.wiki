@@ -1,4 +1,4 @@
-An environment is an isolated system where multiple [[Services]] can be deployed and operated. For example you could have the following environments:
+An Environment is an isolated system where multiple [[Services]] can be deployed and operated. For example you could have the following environments:
 
 - Development (dev)
 - User acceptance testing (uat), often also called staging or non-production (np)
@@ -6,6 +6,6 @@ An environment is an isolated system where multiple [[Services]] can be deployed
 
 ## Monitoring
 
-Each environment can be linked to a logging backend (e.g. an Application Insights resource). 
+Each Environment can be linked to a logging backend (e.g. an Application Insights resource). 
 
-Additionally, for each [[Service|Services]] you can define a filter so that the logs can be visualized and listed per service and environment.
+Additionally, for each [[Service|Services]] you can define a filter so that the logs can be visualized and listed per [[Service|Services]] and [[Environment|Environments]].
