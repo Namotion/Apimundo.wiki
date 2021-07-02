@@ -2,4 +2,4 @@ A Service Deployment describes a deployment of a [[Service|Services]] version wh
 
 ![](https://user-images.githubusercontent.com/2603405/124269098-bb2ff300-db3a-11eb-8ab5-25bcab70391b.png)
 
-To create a Service Deployment, navigate to the [[Service|Services]]'s and click on the "New Deployment" button.
+To create a Service Deployment, navigate to the [[Service|Services]] and click on the "New Deployment" button.
