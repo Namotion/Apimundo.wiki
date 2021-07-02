@@ -70,6 +70,8 @@ To do so just enable Authentication in the App Service and use the following aut
 - **Authentication__Authority:** `https://login.microsoftonline.com/[TenantID]`, the Tenant ID can be found in the Azure Portal, Azure Active Directory Overview page
 - **Authentication__Audience:** The application ID of the authorized Enterprise Application 
 
+See also [Authenticate with password-flow](https://github.com/Namotion/Apimundo/wiki/Integration#authenticate-with-password-flow).
+
 ## Notes
 
 - Currently Google Analytics is configured to a single instance. If you need to turn this off in your local installation, please contact us.
