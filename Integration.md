@@ -60,6 +60,21 @@ apimundo compare-endpoint-document `
     /api-key:"myApiKey" /url:"https://apimundo.com"
 ```
 
+## Authenticate with password-flow
+
+If Apimundo is installed on an App Service with App Service Authentication then API Keys won't work because the App Service doesn't route unauthenticated HTTP requests to the application. In this case you can authenticate with OAuth2 password-flow with a user which for example regular Admin access. Use the following additional CLI parameters: 
+
+```
+add-repository-changeset `
+    ...
+    /url:https://your-apimundo-instance.azurewebsites.net `
+    /token-endpoint:"https://login.microsoftonline.com/YourTenantId/oauth2/token" `
+    /client-id:"YourClientId" `
+    /client-secret:"YourSecret" `
+    /username:"user@domain.com" ` 
+    /password:"YourPassword" 
+```
+
 # CI/CD Integration
 
 ## Azure DevOps YAML Builds
@@ -80,18 +95,3 @@ Upload repository metadata to Apimundo (master branch only):
 ```
 
 The variable `ApimundoApiKey` must be defined as a build variable (can be created in the project admin settings).
-
-## Authenticate with password-flow
-
-If Apimundo is installed on an App Service with App Service Authentication then API Keys won't work because the App Service doesn't route unauthenticated HTTP requests to the application. In this case you can authenticate with OAuth2 password-flow with a user which for example regular Admin access. Use the following additional CLI parameters: 
-
-```
-add-repository-changeset `
-    ...
-    /url:https://your-apimundo-instance.azurewebsites.net `
-    /token-endpoint:"https://login.microsoftonline.com/YourTenantId/oauth2/token" `
-    /client-id:"YourClientId" `
-    /client-secret:"YourSecret" `
-    /username:"user@domain.com" ` 
-    /password:"YourPassword" 
-```
