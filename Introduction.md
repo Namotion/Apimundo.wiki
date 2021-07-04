@@ -1,4 +1,4 @@
-The system allows you to manage the following high-level entities:
+The system allows you to manage the following high-level entities of your software solution:
 
 - [[Organizations]]
     - [[Projects]]
