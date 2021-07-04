@@ -35,7 +35,7 @@ For more information, see [[Services]].
 
 ## Endpoints
 
-An endpoint is an API which can be consumed by other services or external consumers. There are various endpoint types like OpenAPI, GRPC or GraphQL.
+An endpoint describes a component with a well-defined interface (API) which can be consumed by other services or external consumers. Interfaces can be described with various endpoint types like OpenAPI, GRPC or GraphQL.
 
 For more information, see [[Endpoints]].
 
@@ -47,11 +47,15 @@ For more information, see [[Environments]].
 
 ## Repositories
 
-TBD.
+A repository is a store of software artifacts, mostly in the form of code files (e.g. a git repository).
+
+For more information, see [[Repositories]].
 
 ## Recommenders
 
-TBD.
+A recommender evaluates a rule against a software entity, e.g. OpenAPI specification. 
+
+For more information, see [[Recommenders]].
 
 ## Artifacts
 
