@@ -1,4 +1,4 @@
-There are many ways to programmatically manage the Apimundo entities.
+There are many ways to programmatically manage the Apimundo entities. This page describes ways to manage Apimundo from e.g external scripts (in contrast to settings which make Apimundo poll for changes). 
 
 # REST API
 
