@@ -62,7 +62,7 @@ apimundo compare-endpoint-document `
 
 ## Authenticate with password-flow
 
-If Apimundo is installed on an App Service with App Service Authentication then API Keys won't work because the App Service doesn't route unauthenticated HTTP requests to the application. In this case you can authenticate with OAuth2 password-flow with a user which for example regular Admin access. Use the following additional CLI parameters: 
+If Apimundo is installed on an App Service with App Service Authentication then API Keys won't work because the App Service doesn't route unauthenticated HTTP requests to the application. In this case you can authenticate with OAuth2 password-flow with a user with regular Admin access. Use the following additional CLI parameters: 
 
 ```
 add-repository-changeset `
