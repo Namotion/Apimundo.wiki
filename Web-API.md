@@ -1,4 +1,4 @@
-[Explore REST API on apimundo.com](https://apimundo.com/organizations/namotion/projects/apimundo/services/1/endpoints/1/environments/3/version/latest/compare/none)
+[Explore REST API on apimundo.com](https://apimundo.com/organizations/namotion/projects/apimundo/services/1/endpoints/1/environments/3/version/latest/compare/none?tab=operations&operation=Services_GetSerivce)
 
 # Apimundo.Client (.NET SDK)
 
