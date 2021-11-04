@@ -4,9 +4,11 @@ The system allows you to manage the following high-level entities of your softwa
     - [[Projects]]
         - [[Services]]
             - [[Endpoints]] (e.g. OpenAPI, GRPC, GraphQL)
+                - The specification can be defined per Environment
             - [[Service Deployments]]
+                - The actual deployed Service on a given Environment
         - [[Environments]]
-        - [[Repositories]]
+        - [[Repositories]]: Describes a source control repository
             - [[Repository Projects]] (e.g. .csproj)
         - [[Artifacts]]
         - Configuration
