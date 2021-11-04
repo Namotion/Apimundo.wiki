@@ -1,7 +1,7 @@
 - [[Introduction]]
 - [[Authorization]]
 - [[Monitoring]]
-- [[Integration]]
+- [[Integration]] (Web API, SDKs and CLI)
 - [[Recommenders]]
 - [[Comments]]
 - [[Checklist]]
